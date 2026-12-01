@@ -1,6 +1,6 @@
 {
   "name": "paper-observations-gallery",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": false,
   "type": "module",
   "description": "以手绘线稿、直立中文与纸色留白构成的编辑手记图集。",
