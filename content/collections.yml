@@ -1,0 +1,5 @@
+collections:
+  - id: "works"
+    title: "全部作品"
+    description: "以手绘线稿、直立中文与纸色留白构成的编辑手记图集。"
+    order: 0

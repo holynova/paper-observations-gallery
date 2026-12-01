@@ -1,0 +1,1370 @@
+{
+  "version": 1,
+  "generatedBy": "image-gallery-template",
+  "processingSignature": "{\"pipeline\":1,\"widths\":{\"thumb\":[480,768],\"detail\":[960,1440,1920,2560]},\"quality\":{\"avif\":55,\"webp\":78,\"jpeg\":84}}",
+  "collections": [
+    "works"
+  ],
+  "images": [
+    {
+      "id": "image-01-声音地图-封面",
+      "slug": "01-声音地图-封面",
+      "source": "01-声音地图-封面.png",
+      "sourceHash": "bd7d451b3b00f788964c269d15b4aa51ff46b797ecf6a7c5f551a878ce15a0d0",
+      "width": 1080,
+      "height": 1440,
+      "format": "png",
+      "collection": "works",
+      "alt": "纸上观察系列版式插画：声音地图 封面",
+      "caption": "声音地图 封面",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAIEAQMF/8QAGAEAAwEBAAAAAAAAAAAAAAAAAAECAwT/2gAMAwEAAhADEAAAAfY2dJdZNQJRwMVOMVZhtzEOnNv/AP/EAB0QAAEDBQEAAAAAAAAAAAAAAAEAECECERIgMiL/2gAIAQEAAQUC0PZIQ9MbqWyDmUY3q6X/xAAVEQEBAAAAAAAAAAAAAAAAAAABEP/aAAgBAwEBPwGhf//EABYRAQEBAAAAAAAAAAAAAAAAAAIQEf/aAAgBAgEBPwGpZf/EABsQAAIDAAMAAAAAAAAAAAAAAAERABAxICEw/9oACAEBAAY/AuCZh7MTN5W3vl//xAAdEAEAAgEFAQAAAAAAAAAAAAABABExECAhQVFx/9oACAEBAAE/Ie+9lVUlIBtxBcqkWVmGJkoh6g+VOfDVkgLjbR5pk0//2gAMAwEAAgADAAAAEDj4321v/8QAGBEBAAMBAAAAAAAAAAAAAAAAAQAQESH/2gAIAQMBAT8QsXjQ6bP/xAAXEQEBAQEAAAAAAAAAAAAAAAABERAA/9oACAECAQE/ELqCmJGd/8QAIRABAAMAAgIBBQAAAAAAAAAAAQARIRAxQVFxYaHB4fH/2gAIAQEAAT8Qv+Wc+e56vADDqEnjp5+NjuGDXVZBQO6KiKifWfuMXt8AfmUq37MQpsch0oLQBAi0Yn0blkXGmZe98LXYb7yGFHiEBML4/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/01-声音地图-封面/thumb-480.avif",
+              "format": "avif",
+              "bytes": 12053
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/01-声音地图-封面/thumb-768.avif",
+              "format": "avif",
+              "bytes": 19811
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/01-声音地图-封面/thumb-1080.avif",
+              "format": "avif",
+              "bytes": 24544
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/01-声音地图-封面/thumb-480.webp",
+              "format": "webp",
+              "bytes": 16574
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/01-声音地图-封面/thumb-768.webp",
+              "format": "webp",
+              "bytes": 28674
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/01-声音地图-封面/thumb-1080.webp",
+              "format": "webp",
+              "bytes": 41648
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/01-声音地图-封面/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 24833
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/01-声音地图-封面/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 44728
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/01-声音地图-封面/thumb-1080.jpg",
+              "format": "jpeg",
+              "bytes": 68684
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/01-声音地图-封面/detail-960.avif",
+              "format": "avif",
+              "bytes": 24731
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/01-声音地图-封面/detail-1080.avif",
+              "format": "avif",
+              "bytes": 24544
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/01-声音地图-封面/detail-960.webp",
+              "format": "webp",
+              "bytes": 36572
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/01-声音地图-封面/detail-1080.webp",
+              "format": "webp",
+              "bytes": 41648
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/01-声音地图-封面/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 59821
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/01-声音地图-封面/detail-1080.jpg",
+              "format": "jpeg",
+              "bytes": 68684
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-02-雨后看地面-观察内页",
+      "slug": "02-雨后看地面-观察内页",
+      "source": "02-雨后看地面-观察内页.png",
+      "sourceHash": "0d4da881ffa6bce91cb021b05017cafcbb2db729c582fb6315d4348d98b7b19c",
+      "width": 1080,
+      "height": 1440,
+      "format": "png",
+      "collection": "works",
+      "alt": "纸上观察系列版式插画：雨后看地面 观察内页",
+      "caption": "雨后看地面 观察内页",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAwQAAv/EABUBAQEAAAAAAAAAAAAAAAAAAAIB/9oADAMBAAIQAxAAAAG1h7pp09BUakiidmhsikyKdbFf/8QAGhAAAQUBAAAAAAAAAAAAAAAAAgABESAxEP/aAAgBAQABBQJBRsl+QhoOQmxBQO//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAEDAQE/AV//xAAVEQEBAAAAAAAAAAAAAAAAAAABEP/aAAgBAgEBPwFjGf/EABoQAAAHAAAAAAAAAAAAAAAAAAABECAwMUL/2gAIAQEABj8CdpTFzf/EAB0QAAIDAQADAQAAAAAAAAAAAAERABAxISBhcfH/2gAIAQEAAT8hnIPg7p6MnpqxwTPSiP7gygZfY7xQEldA9U6tFiwXf//aAAwDAQACAAMAAAAQFBQRRl//xAAWEQADAAAAAAAAAAAAAAAAAAABEDH/2gAIAQMBAT8QFQqFX//EABURAQEAAAAAAAAAAAAAAAAAABAx/9oACAECAQE/EIIIP//EAB4QAQACAgMBAQEAAAAAAAAAAAEAESExEEFhUXHB/9oACAEBAAE/EKzdv5GWfpBHUrO+NzL0bagAFmOz2GpRyPvUKFlEzcw6rN62j6dyiMMLw/ssVJfXTKZN1wWnsMkAUzfUg4yi+cEECWbgBrHH/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/02-雨后看地面-观察内页/thumb-480.avif",
+              "format": "avif",
+              "bytes": 12804
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/02-雨后看地面-观察内页/thumb-768.avif",
+              "format": "avif",
+              "bytes": 22438
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/02-雨后看地面-观察内页/thumb-1080.avif",
+              "format": "avif",
+              "bytes": 27941
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/02-雨后看地面-观察内页/thumb-480.webp",
+              "format": "webp",
+              "bytes": 16982
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/02-雨后看地面-观察内页/thumb-768.webp",
+              "format": "webp",
+              "bytes": 30942
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/02-雨后看地面-观察内页/thumb-1080.webp",
+              "format": "webp",
+              "bytes": 46410
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/02-雨后看地面-观察内页/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 24106
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/02-雨后看地面-观察内页/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 45003
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/02-雨后看地面-观察内页/thumb-1080.jpg",
+              "format": "jpeg",
+              "bytes": 70431
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/02-雨后看地面-观察内页/detail-960.avif",
+              "format": "avif",
+              "bytes": 28088
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/02-雨后看地面-观察内页/detail-1080.avif",
+              "format": "avif",
+              "bytes": 27941
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/02-雨后看地面-观察内页/detail-960.webp",
+              "format": "webp",
+              "bytes": 40654
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/02-雨后看地面-观察内页/detail-1080.webp",
+              "format": "webp",
+              "bytes": 46410
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/02-雨后看地面-观察内页/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 60440
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/02-雨后看地面-观察内页/detail-1080.jpg",
+              "format": "jpeg",
+              "bytes": 70431
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-03-番茄切面-双栏对照",
+      "slug": "03-番茄切面-双栏对照",
+      "source": "03-番茄切面-双栏对照.png",
+      "sourceHash": "24dc5911a086b3b266197a6c8620f55c2900b90a28843b6a516cfd7e610c0449",
+      "width": 1080,
+      "height": 1440,
+      "format": "png",
+      "collection": "works",
+      "alt": "纸上观察系列版式插画：番茄切面 双栏对照",
+      "caption": "番茄切面 双栏对照",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAEDBAIF/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEC/9oADAMBAAIQAxAAAAH2Qz5ugz6DjlVI1nUTGJgf/8QAGxABAAMBAAMAAAAAAAAAAAAAAQACETEgITD/2gAIAQEAAQUC8UZURltygkuWU5bpPWnM+H//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAEDAQE/AV//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAECAQE/AV//xAAbEAACAwADAAAAAAAAAAAAAAAAIRARMSAwcf/aAAgBAQAGPwLjVL0yEMQzIzq//8QAHRABAAIBBQEAAAAAAAAAAAAAAQARMRAgIVGBQf/aAAgBAQABPyH7szMfcOYE8z3Qqr5l1fy50h1cKEVsA4lisjRtIrtEOYUSh0o62f/aAAwDAQACAAMAAAAQGOLz+O//xAAXEQEBAQEAAAAAAAAAAAAAAAARECEA/9oACAEDAQE/EI4c4X//xAAWEQEBAQAAAAAAAAAAAAAAAAAQEQD/2gAIAQIBAT8QJo//xAAhEAEAAgEEAQUAAAAAAAAAAAABABEhMUFRcbEQIGGB8f/aAAgBAQABPxCnK3qKhgXqDeydys6xKJyVGFkBFRY1IBbc9fR1Qsb1ZxB9E1StXzCF7rwUyrAGWLcoUr+wdqzU4hsQ3l38yuwzxGmz9KQBR5i63zCgAizaL69n/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/03-番茄切面-双栏对照/thumb-480.avif",
+              "format": "avif",
+              "bytes": 14264
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/03-番茄切面-双栏对照/thumb-768.avif",
+              "format": "avif",
+              "bytes": 24372
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/03-番茄切面-双栏对照/thumb-1080.avif",
+              "format": "avif",
+              "bytes": 31144
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/03-番茄切面-双栏对照/thumb-480.webp",
+              "format": "webp",
+              "bytes": 19638
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/03-番茄切面-双栏对照/thumb-768.webp",
+              "format": "webp",
+              "bytes": 35722
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/03-番茄切面-双栏对照/thumb-1080.webp",
+              "format": "webp",
+              "bytes": 52546
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/03-番茄切面-双栏对照/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 28093
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/03-番茄切面-双栏对照/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 52647
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/03-番茄切面-双栏对照/thumb-1080.jpg",
+              "format": "jpeg",
+              "bytes": 81627
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/03-番茄切面-双栏对照/detail-960.avif",
+              "format": "avif",
+              "bytes": 30433
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/03-番茄切面-双栏对照/detail-1080.avif",
+              "format": "avif",
+              "bytes": 31144
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/03-番茄切面-双栏对照/detail-960.webp",
+              "format": "webp",
+              "bytes": 45970
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/03-番茄切面-双栏对照/detail-1080.webp",
+              "format": "webp",
+              "bytes": 52546
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/03-番茄切面-双栏对照/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 69917
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/03-番茄切面-双栏对照/detail-1080.jpg",
+              "format": "jpeg",
+              "bytes": 81627
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-04-叶脉里有一张地图",
+      "slug": "04-叶脉里有一张地图",
+      "source": "04-叶脉里有一张地图.svg",
+      "sourceHash": "28db6ff345b0c5e40a86a998125af4b84f450a1d2f81e1a83ad724d0e7fdf04f",
+      "width": 1080,
+      "height": 1440,
+      "format": "svg",
+      "collection": "works",
+      "alt": "纸上观察系列版式插画：叶脉里有一张地图",
+      "caption": "叶脉里有一张地图",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAgEAAwX/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAf/aAAwDAQACEAMQAAAB9emxaGHIwOnNkV1S7H//xAAcEAACAgIDAAAAAAAAAAAAAAAAARAREiAhMDH/2gAIAQEAAQUC0aRSMVFHhfMMQun/xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAEDAQE/AV//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAECAQE/AV//xAAUEAEAAAAAAAAAAAAAAAAAAABA/9oACAEBAAY/Akf/xAAcEAADAAMAAwAAAAAAAAAAAAAAAREQITEgUXH/2gAIAQEAAT8huylXvDD2kKGl0SHUsNGaUqBO45EwduhfCYnh/9oADAMBAAIAAwAAABDmnObWn//EABYRAQEBAAAAAAAAAAAAAAAAAAEQAP/aAAgBAwEBPxCOL//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQIBAT8QX//EACAQAQACAQMFAQAAAAAAAAAAAAEAESEQMUEgUWGBkXH/2gAIAQEAAT8Qa73H5AJdn2bGGfM53lkY2PuCQNCmBgic6MW36Y2a23yy0l9Sp50K4l4qUguHtcGFnHNd7iUzRlO2lLvP3o//2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/04-叶脉里有一张地图/thumb-480.avif",
+              "format": "avif",
+              "bytes": 9144
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/04-叶脉里有一张地图/thumb-768.avif",
+              "format": "avif",
+              "bytes": 14584
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/04-叶脉里有一张地图/thumb-1080.avif",
+              "format": "avif",
+              "bytes": 20883
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/04-叶脉里有一张地图/thumb-480.webp",
+              "format": "webp",
+              "bytes": 11496
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/04-叶脉里有一张地图/thumb-768.webp",
+              "format": "webp",
+              "bytes": 21318
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/04-叶脉里有一张地图/thumb-1080.webp",
+              "format": "webp",
+              "bytes": 32446
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/04-叶脉里有一张地图/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 17968
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/04-叶脉里有一张地图/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 32606
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/04-叶脉里有一张地图/thumb-1080.jpg",
+              "format": "jpeg",
+              "bytes": 52913
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/04-叶脉里有一张地图/detail-960.avif",
+              "format": "avif",
+              "bytes": 18494
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/04-叶脉里有一张地图/detail-1080.avif",
+              "format": "avif",
+              "bytes": 20883
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/04-叶脉里有一张地图/detail-960.webp",
+              "format": "webp",
+              "bytes": 28250
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/04-叶脉里有一张地图/detail-1080.webp",
+              "format": "webp",
+              "bytes": 32446
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/04-叶脉里有一张地图/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 45736
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/04-叶脉里有一张地图/detail-1080.jpg",
+              "format": "jpeg",
+              "bytes": 52913
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-05-茶水慢下来",
+      "slug": "05-茶水慢下来",
+      "source": "05-茶水慢下来.svg",
+      "sourceHash": "4fbf97fda339a8a8d6e700ced2d55d532dd111672d1e8360cf3976f8bef76a1e",
+      "width": 1080,
+      "height": 1440,
+      "format": "svg",
+      "collection": "works",
+      "alt": "纸上观察系列版式插画：茶水慢下来",
+      "caption": "茶水慢下来",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAECAwX/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQL/2gAMAwEAAhADEAAAAeu0ZUAJVCxplcU2aiYR/8QAGxAAAgMAAwAAAAAAAAAAAAAAAAECEBEgMDH/2gAIAQEAAQUC4YjFeHhrFUqj0//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQMBAT8BX//EABURAQEAAAAAAAAAAAAAAAAAABAB/9oACAECAQE/AWP/xAAUEAEAAAAAAAAAAAAAAAAAAABA/9oACAEBAAY/Akf/xAAbEAACAwEBAQAAAAAAAAAAAAABEQAQIUEgMf/aAAgBAQABPyF7HZIdEGCHyyBhxDyhMUDFCoW8gfYhS8f/2gAMAwEAAgADAAAAEMwxmRS//8QAFhEBAQEAAAAAAAAAAAAAAAAAARAA/9oACAEDAQE/EIZv/8QAGREAAwADAAAAAAAAAAAAAAAAAAEQESEx/9oACAECAQE/EI+DbmD/xAAgEAACAgICAgMAAAAAAAAAAAABEQAhEDFBYSBxUYGR/9oACAEBAAE/ECphmhqoAKsX3jncdBE+4OEOQXGSDLfuJVs/MrFr6bl9hBLQCLHUQIRHalxCfuGQopdoYRu/3w//2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/05-茶水慢下来/thumb-480.avif",
+              "format": "avif",
+              "bytes": 8785
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/05-茶水慢下来/thumb-768.avif",
+              "format": "avif",
+              "bytes": 13969
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/05-茶水慢下来/thumb-1080.avif",
+              "format": "avif",
+              "bytes": 19674
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/05-茶水慢下来/thumb-480.webp",
+              "format": "webp",
+              "bytes": 11012
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/05-茶水慢下来/thumb-768.webp",
+              "format": "webp",
+              "bytes": 20452
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/05-茶水慢下来/thumb-1080.webp",
+              "format": "webp",
+              "bytes": 30986
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/05-茶水慢下来/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 17789
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/05-茶水慢下来/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 32200
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/05-茶水慢下来/thumb-1080.jpg",
+              "format": "jpeg",
+              "bytes": 51124
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/05-茶水慢下来/detail-960.avif",
+              "format": "avif",
+              "bytes": 17379
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/05-茶水慢下来/detail-1080.avif",
+              "format": "avif",
+              "bytes": 19674
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/05-茶水慢下来/detail-960.webp",
+              "format": "webp",
+              "bytes": 27370
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/05-茶水慢下来/detail-1080.webp",
+              "format": "webp",
+              "bytes": 30986
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/05-茶水慢下来/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 43776
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/05-茶水慢下来/detail-1080.jpg",
+              "format": "jpeg",
+              "bytes": 51124
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-06-夜市收摊以后",
+      "slug": "06-夜市收摊以后",
+      "source": "06-夜市收摊以后.svg",
+      "sourceHash": "b2fb7a00986f36db1a62ec3d398531408e626c4f2f1c9f8be6e377bc95350f24",
+      "width": 1080,
+      "height": 1440,
+      "format": "svg",
+      "collection": "works",
+      "alt": "纸上观察系列版式插画：夜市收摊以后",
+      "caption": "夜市收摊以后",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAECAwX/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQL/2gAMAwEAAhADEAAAAewJZWJim4XPXHRabLlMJf/EABwQAAICAgMAAAAAAAAAAAAAAAABETECEBIgMP/aAAgBAQABBQLpCOK3BRInOsqMa8P/xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAEDAQE/AV//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAECAQE/AV//xAAVEAEBAAAAAAAAAAAAAAAAAAAwMf/aAAgBAQAGPwIq3//EAB0QAAMAAgIDAAAAAAAAAAAAAAABERAhMUEgUXH/2gAIAQEAAT8huyr3l0rQulZaMcXRyvIkwt0H8F7Dt0KvlEWJ4f/aAAwDAQACAAMAAAAQTLCMFK//xAAYEQACAwAAAAAAAAAAAAAAAAABEAAhMf/aAAgBAwEBPxBDYRT/AP/EABYRAQEBAAAAAAAAAAAAAAAAAAEQAP/aAAgBAgEBPxCOL//EACEQAQACAgIBBQEAAAAAAAAAAAEAESExEEGRIFFhgaHR/9oACAEBAAE/EGtVfyDdPMu9TvcagK7ZkI5w07gAAdcIW3n2ZmrW4yrBNGzdMyPY1wmBcC5GeP7GMCfDMyi/dEYaJm0cUu8+fR//2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/06-夜市收摊以后/thumb-480.avif",
+              "format": "avif",
+              "bytes": 9144
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/06-夜市收摊以后/thumb-768.avif",
+              "format": "avif",
+              "bytes": 14006
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/06-夜市收摊以后/thumb-1080.avif",
+              "format": "avif",
+              "bytes": 20214
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/06-夜市收摊以后/thumb-480.webp",
+              "format": "webp",
+              "bytes": 11292
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/06-夜市收摊以后/thumb-768.webp",
+              "format": "webp",
+              "bytes": 20692
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/06-夜市收摊以后/thumb-1080.webp",
+              "format": "webp",
+              "bytes": 31172
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/06-夜市收摊以后/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 19832
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/06-夜市收摊以后/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 35758
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/06-夜市收摊以后/thumb-1080.jpg",
+              "format": "jpeg",
+              "bytes": 57385
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/06-夜市收摊以后/detail-960.avif",
+              "format": "avif",
+              "bytes": 17521
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/06-夜市收摊以后/detail-1080.avif",
+              "format": "avif",
+              "bytes": 20214
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/06-夜市收摊以后/detail-960.webp",
+              "format": "webp",
+              "bytes": 27666
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/06-夜市收摊以后/detail-1080.webp",
+              "format": "webp",
+              "bytes": 31172
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/06-夜市收摊以后/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 49152
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/06-夜市收摊以后/detail-1080.jpg",
+              "format": "jpeg",
+              "bytes": 57385
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-07-鸟停在六点",
+      "slug": "07-鸟停在六点",
+      "source": "07-鸟停在六点.svg",
+      "sourceHash": "abf5f22ae63bd80bf507c13c206928d0842e08748b078aa535e7565b56906318",
+      "width": 1080,
+      "height": 1440,
+      "format": "svg",
+      "collection": "works",
+      "alt": "纸上观察系列版式插画：鸟停在六点",
+      "caption": "鸟停在六点",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAQACAwX/xAAVAQEBAAAAAAAAAAAAAAAAAAABAP/aAAwDAQACEAMQAAAB9dItVEGstjpy2isI1X//xAAaEAACAgMAAAAAAAAAAAAAAAAAARARIDAx/9oACAEBAAEFAsGkUpo4XLhaf//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQMBAT8BX//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQIBAT8BX//EABQQAQAAAAAAAAAAAAAAAAAAAED/2gAIAQEABj8CR//EABwQAAICAgMAAAAAAAAAAAAAAAERABAhQSBRcf/aAAgBAQABPyF5jsg5EHRZA2gu68j7hb3A9iIUuH//2gAMAwEAAgADAAAAENQ0bRaf/8QAFhEBAQEAAAAAAAAAAAAAAAAAARAA/9oACAEDAQE/EI4v/8QAGBEAAgMAAAAAAAAAAAAAAAAAARAAITH/2gAIAQIBAT8QQ2EU/wD/xAAgEAEAAgIBBAMAAAAAAAAAAAABABEhQRAgMWGRUYGh/9oACAEBAAE/EGtc/ko7ON95ZCXzMJBjtyhbfuIDF/bFji0ulNSpfAUEgvhayVMVirmqI8Ma0TxcUu8++j//2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/07-鸟停在六点/thumb-480.avif",
+              "format": "avif",
+              "bytes": 8543
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/07-鸟停在六点/thumb-768.avif",
+              "format": "avif",
+              "bytes": 13446
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/07-鸟停在六点/thumb-1080.avif",
+              "format": "avif",
+              "bytes": 19504
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/07-鸟停在六点/thumb-480.webp",
+              "format": "webp",
+              "bytes": 10474
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/07-鸟停在六点/thumb-768.webp",
+              "format": "webp",
+              "bytes": 19498
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/07-鸟停在六点/thumb-1080.webp",
+              "format": "webp",
+              "bytes": 29896
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/07-鸟停在六点/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 16771
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/07-鸟停在六点/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 30269
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/07-鸟停在六点/thumb-1080.jpg",
+              "format": "jpeg",
+              "bytes": 49011
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/07-鸟停在六点/detail-960.avif",
+              "format": "avif",
+              "bytes": 17170
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/07-鸟停在六点/detail-1080.avif",
+              "format": "avif",
+              "bytes": 19504
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/07-鸟停在六点/detail-960.webp",
+              "format": "webp",
+              "bytes": 26168
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/07-鸟停在六点/detail-1080.webp",
+              "format": "webp",
+              "bytes": 29896
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/07-鸟停在六点/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 41858
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/07-鸟停在六点/detail-1080.jpg",
+              "format": "jpeg",
+              "bytes": 49011
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-08-海边捡来的蓝",
+      "slug": "08-海边捡来的蓝",
+      "source": "08-海边捡来的蓝.svg",
+      "sourceHash": "c154e87308f71f91c03c8da81d2cd5e76adc77ea309b2d2543ddf1403e92686c",
+      "width": 1080,
+      "height": 1440,
+      "format": "svg",
+      "collection": "works",
+      "alt": "纸上观察系列版式插画：海边捡来的蓝",
+      "caption": "海边捡来的蓝",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAECAwX/xAAVAQEBAAAAAAAAAAAAAAAAAAABAP/aAAwDAQACEAMQAAAB67kKxMpKho0w2QpgphX/xAAdEAACAQQDAAAAAAAAAAAAAAAAAQIQERIhIDAx/9oACAEBAAEFAuDSMVWx4ZC3SRbcR9H/xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAEDAQE/AV//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAECAQE/AV//xAAUEAEAAAAAAAAAAAAAAAAAAABA/9oACAEBAAY/Akf/xAAeEAADAAICAwEAAAAAAAAAAAAAAREQIUFRIDFxgf/aAAgBAQABPyFuMq7yy9rZXgSimGjZr0K/BowlRXx0Joq6QneCLE8P/9oADAMBAAIAAwAAABD0uXmUn//EABcRAAMBAAAAAAAAAAAAAAAAAAEQMQD/2gAIAQMBAT8QRmFf/8QAFhEBAQEAAAAAAAAAAAAAAAAAARAA/9oACAECAQE/EIZv/8QAHhABAAICAwADAAAAAAAAAAAAAQARIUEQMXEggZH/2gAIAQEAAT8QtO8axMWQesGyxsm+4pSfULCGAAwGDi0I37EG7W6tljY9Lh2cNhitnGw39xhKVbgm2J7E7I9mbrii3n9+H//Z",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/08-海边捡来的蓝/thumb-480.avif",
+              "format": "avif",
+              "bytes": 10228
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/08-海边捡来的蓝/thumb-768.avif",
+              "format": "avif",
+              "bytes": 16171
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/08-海边捡来的蓝/thumb-1080.avif",
+              "format": "avif",
+              "bytes": 23926
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/08-海边捡来的蓝/thumb-480.webp",
+              "format": "webp",
+              "bytes": 13346
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/08-海边捡来的蓝/thumb-768.webp",
+              "format": "webp",
+              "bytes": 25362
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/08-海边捡来的蓝/thumb-1080.webp",
+              "format": "webp",
+              "bytes": 38768
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/08-海边捡来的蓝/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 20413
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/08-海边捡来的蓝/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 38063
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/08-海边捡来的蓝/thumb-1080.jpg",
+              "format": "jpeg",
+              "bytes": 61290
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/08-海边捡来的蓝/detail-960.avif",
+              "format": "avif",
+              "bytes": 20568
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/08-海边捡来的蓝/detail-1080.avif",
+              "format": "avif",
+              "bytes": 23926
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/08-海边捡来的蓝/detail-960.webp",
+              "format": "webp",
+              "bytes": 33608
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/08-海边捡来的蓝/detail-1080.webp",
+              "format": "webp",
+              "bytes": 38768
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/08-海边捡来的蓝/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 52394
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/08-海边捡来的蓝/detail-1080.jpg",
+              "format": "jpeg",
+              "bytes": 61290
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-09-云从窗缝经过",
+      "slug": "09-云从窗缝经过",
+      "source": "09-云从窗缝经过.svg",
+      "sourceHash": "4c64a315d243e94bc1a71fabec8df8d1d615e543c3b99e887641b2b0c2469935",
+      "width": 1080,
+      "height": 1440,
+      "format": "svg",
+      "collection": "works",
+      "alt": "纸上观察系列版式插画：云从窗缝经过",
+      "caption": "云从窗缝经过",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAECAwX/xAAVAQEBAAAAAAAAAAAAAAAAAAABAP/aAAwDAQACEAMQAAAB7AkViZKbhpvO0ZQKYV//xAAcEAACAQUBAAAAAAAAAAAAAAAAARECEBIgIUH/2gAIAQEAAQUC0hGKvA+EsVqjhSe7/wD/xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAEDAQE/AV//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAECAQE/AV//xAAVEAEBAAAAAAAAAAAAAAAAAAAwMf/aAAgBAQAGPwIq3//EAB4QAQABAwUBAAAAAAAAAAAAAAEAEBFBICExUXGh/9oACAEBAAE/IV3lzuqjvDCQLFqIWdGZ0Q1N+acCePk4vsb4QXJLGr//2gAMAwEAAgADAAAAEESwQVaf/8QAFhEBAQEAAAAAAAAAAAAAAAAAARAA/9oACAEDAQE/EI4v/8QAGBEAAgMAAAAAAAAAAAAAAAAAARAAITH/2gAIAQIBAT8QQ2EU/wD/xAAhEAEAAgEDBAMAAAAAAAAAAAABESEAEDFBIGGBkVFxof/aAAgBAQABPxCC0/mDbB86c75Usv3klRnAAUBBpIGfeVioVF3gjueMdzkMaGyJBvBkuxPlgsCBpUZxEnZxlQZ2NIJm/fR//9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/09-云从窗缝经过/thumb-480.avif",
+              "format": "avif",
+              "bytes": 8491
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/09-云从窗缝经过/thumb-768.avif",
+              "format": "avif",
+              "bytes": 13116
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/09-云从窗缝经过/thumb-1080.avif",
+              "format": "avif",
+              "bytes": 18825
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/09-云从窗缝经过/thumb-480.webp",
+              "format": "webp",
+              "bytes": 10612
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/09-云从窗缝经过/thumb-768.webp",
+              "format": "webp",
+              "bytes": 19206
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/09-云从窗缝经过/thumb-1080.webp",
+              "format": "webp",
+              "bytes": 29318
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/09-云从窗缝经过/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 19003
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/09-云从窗缝经过/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 34689
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/09-云从窗缝经过/thumb-1080.jpg",
+              "format": "jpeg",
+              "bytes": 56365
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/09-云从窗缝经过/detail-960.avif",
+              "format": "avif",
+              "bytes": 16698
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/09-云从窗缝经过/detail-1080.avif",
+              "format": "avif",
+              "bytes": 18825
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/09-云从窗缝经过/detail-960.webp",
+              "format": "webp",
+              "bytes": 25854
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/09-云从窗缝经过/detail-1080.webp",
+              "format": "webp",
+              "bytes": 29318
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/09-云从窗缝经过/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 47589
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/09-云从窗缝经过/detail-1080.jpg",
+              "format": "jpeg",
+              "bytes": 56365
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-10-一条街的回声",
+      "slug": "10-一条街的回声",
+      "source": "10-一条街的回声.svg",
+      "sourceHash": "846a7eecec82f70dd89a2ed0d0e6626d94c193f1e8faa9d169609c42a77f910e",
+      "width": 1080,
+      "height": 1440,
+      "format": "svg",
+      "collection": "works",
+      "alt": "纸上观察系列版式插画：一条街的回声",
+      "caption": "一条街的回声",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAECAwX/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQL/2gAMAwEAAhADEAAAAewJZWAJVBN5aKOixMD/xAAcEAACAgIDAAAAAAAAAAAAAAAAARARAhIgITD/2gAIAQEAAQUC4OjVTQ+ixO4yjEfh/8QAFBEBAAAAAAAAAAAAAAAAAAAAIP/aAAgBAwEBPwFf/8QAFBEBAAAAAAAAAAAAAAAAAAAAIP/aAAgBAgEBPwFf/8QAFhAAAwAAAAAAAAAAAAAAAAAAIDFA/9oACAEBAAY/AhUf/8QAHRABAAICAgMAAAAAAAAAAAAAAQAREDEgIUFRcf/aAAgBAQABPyFalnvIW4RawhYqwTneEr7BRLX1BXZKMVw//9oADAMBAAIAAwAAABB8MejWn//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQMBAT8QX//EABURAQEAAAAAAAAAAAAAAAAAABAB/9oACAECAQE/EGP/xAAgEAEAAgICAgMBAAAAAAAAAAABABEhMRCRQYEgYXHh/9oACAEBAAE/ELGbr1Uu0O4Nlk87mBI1nM2AQAAABoOLQ3f7AGvVsyxXf8lVxSb4Ciq6cylVfRl4ht8zaC+404J9XFLvPfw//9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/10-一条街的回声/thumb-480.avif",
+              "format": "avif",
+              "bytes": 8276
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/10-一条街的回声/thumb-768.avif",
+              "format": "avif",
+              "bytes": 13155
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/10-一条街的回声/thumb-1080.avif",
+              "format": "avif",
+              "bytes": 18820
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/10-一条街的回声/thumb-480.webp",
+              "format": "webp",
+              "bytes": 10412
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/10-一条街的回声/thumb-768.webp",
+              "format": "webp",
+              "bytes": 19486
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/10-一条街的回声/thumb-1080.webp",
+              "format": "webp",
+              "bytes": 29748
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/10-一条街的回声/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 17553
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/10-一条街的回声/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 32516
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/10-一条街的回声/thumb-1080.jpg",
+              "format": "jpeg",
+              "bytes": 52789
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/10-一条街的回声/detail-960.avif",
+              "format": "avif",
+              "bytes": 16407
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/10-一条街的回声/detail-1080.avif",
+              "format": "avif",
+              "bytes": 18820
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/10-一条街的回声/detail-960.webp",
+              "format": "webp",
+              "bytes": 26250
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/10-一条街的回声/detail-1080.webp",
+              "format": "webp",
+              "bytes": 29748
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/10-一条街的回声/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 43953
+            },
+            {
+              "width": 1080,
+              "height": 1440,
+              "src": "/media/10-一条街的回声/detail-1080.jpg",
+              "format": "jpeg",
+              "bytes": 52789
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
